@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/banner.svg" alt="Vishal Sharma, Senior Full Stack Developer, AI Developer and Project Lead" width="100%" /></p>
+<p align="center"><img src="./assets/banner.svg" alt="Vishal Sharma, Senior Full Stack Developer and AI Developer" width="100%" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishal-sharma-0b656396/"><img src="https://img.shields.io/badge/LinkedIn-Vishal%20Sharma-0f766e?style=for-the-badge" alt="LinkedIn: Vishal Sharma" /></a>
@@ -8,7 +8,7 @@
 
 ## 👋 About me
 
-I'm a **senior full stack developer and project lead** with nearly 6 years of professional experience. I take products from requirements and architecture to production, and lead developers along the way.
+I'm a **senior full stack developer** with nearly 6 years of professional experience. I take products from requirements and architecture to production, and lead projects and developers along the way.
 
 - 🧱 **Full stack products:** multi-tenant SaaS, CRMs, marketplaces, e-commerce and booking platforms
 - 🤖 **AI features:** LLM integration, RAG, tool calling, real-time voice agents and on-device models
